@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+data/demo/
+data/chroma/
+data/chroma_db/
+data/vectorstore.pkl
+
+# System files
+.DS_Store
